@@ -1,0 +1,15 @@
+estrategia,modelo,conjunto,n,MSE,RMSE,R2,MAE,sesgo_medio
+experimentos_reservados,lineal,ajuste,224382,0.0489958,0.22135,0.543697,0.162942,-3.23456e-15
+experimentos_reservados,lineal,evaluacion,116048,0.054909,0.234327,0.484093,0.179047,0.0198402
+experimentos_reservados,lineal,evaluacion_traj_UNI_CORR_500_03,31031,0.0745102,0.272966,-1.38401,0.228604,0.210962
+experimentos_reservados,lineal,evaluacion_traj_UNI_CORR_500_06,52279,0.0314509,0.177344,0.170053,0.117333,0.0280411
+experimentos_reservados,lineal,evaluacion_traj_UNI_CORR_500_09,32738,0.0737898,0.271643,-0.0353133,0.230623,-0.174413
+experimentos_reservados,weidmann,ajuste,224382,0.0421881,0.205397,0.607098,0.1525,7.85708e-12
+experimentos_reservados,weidmann,evaluacion,116048,0.0455767,0.213487,0.571776,0.158779,0.0139717
+experimentos_reservados,weidmann,evaluacion_traj_UNI_CORR_500_03,31031,0.05324,0.230738,-0.703453,0.18632,0.144927
+experimentos_reservados,weidmann,evaluacion_traj_UNI_CORR_500_06,52279,0.0348503,0.186682,0.0803479,0.134007,0.0172292
+experimentos_reservados,weidmann,evaluacion_traj_UNI_CORR_500_09,32738,0.0554417,0.235461,0.222121,0.172232,-0.115357
+bloque_temporal_70_30,lineal,ajuste,241635,0.048771,0.220842,0.554369,0.16531,1.1688e-10
+bloque_temporal_70_30,lineal,evaluacion,98795,0.0617332,0.248462,0.253256,0.189129,-0.148985
+bloque_temporal_70_30,weidmann,ajuste,241635,0.0403181,0.200794,0.631606,0.149467,4.65142e-10
+bloque_temporal_70_30,weidmann,evaluacion,98795,0.0564949,0.237687,0.31662,0.178685,-0.141167

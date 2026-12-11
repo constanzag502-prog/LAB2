@@ -62,6 +62,12 @@ def cargar_experimento(
     )
 
     filas_iniciales = len(df)
+
+    #  [Lab 2] Orden temporal tal como viene en el archivo, antes de ordenar:
+    #  dentro de cada peatón el frame debería crecer fila a fila
+    salto_frame = df.groupby("id")["frame"].diff()
+    frames_desordenados = int((salto_frame <= 0).sum())
+
     df = df.drop_duplicates(subset=["id", "frame"], keep="first")
     duplicados_eliminados = filas_iniciales - len(df)
 
@@ -74,6 +80,7 @@ def cargar_experimento(
         "fps_utilizado": fps_final,
         "observaciones_leidas": int(filas_iniciales),
         "observaciones_aceptadas": 0,
+        "frames_desordenados_en_archivo": frames_desordenados,
         "detalle_descartes_observaciones": {
             "duplicados_espaciotemporales": int(duplicados_eliminados),
             "id_o_frame_invalido": 0,

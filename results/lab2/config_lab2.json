@@ -1,0 +1,82 @@
+{
+  "fecha_ejecucion": "2026-12-10T21:15:23",
+  "parametros": {
+    "ruta_entrada": "data",
+    "ruta_salida": "results",
+    "fps": null,
+    "umbral_detencion": 0.2,
+    "duracion_min_detencion": 0.5,
+    "v_max_salto": 4.0,
+    "min_frames": 10,
+    "min_desplazamiento": 0.5,
+    "ancho_corredor": 5.0,
+    "largo_area": 2.0,
+    "x_linea_flujo": 0.0,
+    "limites_zonas": [
+      -4.5,
+      -1.5,
+      1.5,
+      4.5
+    ],
+    "paso_muestreo_frames": 5,
+    "fraccion_estacionario": [
+      0.15,
+      0.85
+    ],
+    "ventana_flujo_s": 10.0,
+    "cambios_geometria_s": {
+      "traj_UNI_CORR_500_08": 90.0
+    },
+    "ventana_velocidad_centrada_s": 1.0,
+    "repeticiones_benchmark": 7,
+    "ventana_suavizado": 25,
+    "ventanas_comparacion": [
+      5,
+      25,
+      50
+    ],
+    "factor_iqr": 1.5,
+    "tamano_celda_m": 0.25,
+    "limites_x_mapa": [
+      -6.0,
+      5.5
+    ],
+    "limites_y_mapa": [
+      -0.5,
+      5.5
+    ],
+    "k_vecinos": 10,
+    "paso_frames_modelo": 5,
+    "x_region_modelo": [
+      -3.0,
+      3.0
+    ],
+    "experimentos_validacion": [
+      "traj_UNI_CORR_500_03",
+      "traj_UNI_CORR_500_06",
+      "traj_UNI_CORR_500_09"
+    ],
+    "fraccion_ajuste_temporal": 0.7,
+    "semilla": 42
+  },
+  "versiones": {
+    "python": "3.15.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "figuras": [
+    "01_trayectorias.png",
+    "02_histograma_velocidades.png",
+    "03_boxplot_velocidad_experimentos.png",
+    "04_serie_temporal_velocidad.png",
+    "05_mapa_calor_densidad.png",
+    "05b_mapa_calor_frecuencia.png",
+    "05c_mapa_velocidad.png",
+    "06_espaciamiento_vs_velocidad.png",
+    "07_residuos_modelos.png",
+    "08_flujo_densidad.png",
+    "09_benchmark_vectorizacion.png"
+  ]
+}

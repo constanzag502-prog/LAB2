@@ -1,0 +1,6 @@
+indicador,peatones_comparados,diferencia_max,diferencia_media,tolerancia,consistente
+T_s,6231,0,0,0.0001,True
+Dr_m,6231,4.99987e-05,2.52237e-05,0.0001,True
+D_m,6231,4.99976e-05,2.45299e-05,0.0001,True
+v_media_m_s,6231,4.99713e-05,2.50264e-05,0.0001,True
+E,6231,4.99937e-05,2.49811e-05,0.0001,True

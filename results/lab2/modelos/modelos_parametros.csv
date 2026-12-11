@@ -1,0 +1,11 @@
+modelo,parametro,estimacion,error_estandar,ic95_inf,ic95_sup,en_limite_de_restriccion,n_observaciones,ajuste
+lineal,a,-0.213546,0.00129304,-0.21608,-0.211012,False,340430,todos los experimentos
+lineal,b,0.794872,0.0012887,0.792347,0.797398,False,340430,todos los experimentos
+weidmann,v0,1.54968,0.00482379,1.54022,1.55913,False,340430,todos los experimentos
+weidmann,T,0.557902,0.00163049,0.554706,0.561098,False,340430,todos los experimentos
+weidmann,l,0.541031,0.000749248,0.539563,0.5425,False,340430,todos los experimentos
+lineal,a,-0.156449,0.00144658,-0.159284,-0.153613,False,224382,solo experimentos de ajuste
+lineal,b,0.728195,0.00140833,0.725435,0.730955,False,224382,solo experimentos de ajuste
+weidmann,v0,1.64167,0.00628686,1.62935,1.65399,False,224382,solo experimentos de ajuste
+weidmann,T,0.616977,0.00226281,0.612542,0.621412,False,224382,solo experimentos de ajuste
+weidmann,l,0.516032,0.00106685,0.513941,0.518123,False,224382,solo experimentos de ajuste

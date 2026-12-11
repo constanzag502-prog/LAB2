@@ -1,5 +1,6 @@
 """Coordinación secuencial de etapas de procesamiento."""
 
+import time
 from typing import Any
 
 from .contexto import ContextoPipeline
@@ -23,7 +24,9 @@ class Pipeline:
             nombre_etapa = getattr(etapa, "nombre", type(etapa).__name__)
             print(f"Etapa {numero}/{len(self._etapas)}: {nombre_etapa}")
             try:
+                inicio = time.perf_counter()
                 resultado = etapa.ejecutar(resultado, contexto)
+                print(f"  ({time.perf_counter() - inicio:.1f} s)")
             except NotImplementedError as error:
                 detalle = str(error) or "Etapa pendiente de implementación"
                 print(f"Pipeline detenido en {nombre_etapa}: {detalle}.")

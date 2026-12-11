@@ -25,7 +25,38 @@
         "ventana_flujo_s": 10.0,
         "cambios_geometria_s": {
             "traj_UNI_CORR_500_08": 90.0
-        }
+        },
+        "ventana_velocidad_centrada_s": 1.0,
+        "repeticiones_benchmark": 7,
+        "ventana_suavizado": 25,
+        "ventanas_comparacion": [
+            5,
+            25,
+            50
+        ],
+        "factor_iqr": 1.5,
+        "tamano_celda_m": 0.25,
+        "limites_x_mapa": [
+            -6.0,
+            5.5
+        ],
+        "limites_y_mapa": [
+            -0.5,
+            5.5
+        ],
+        "k_vecinos": 10,
+        "paso_frames_modelo": 5,
+        "x_region_modelo": [
+            -3.0,
+            3.0
+        ],
+        "experimentos_validacion": [
+            "traj_UNI_CORR_500_03",
+            "traj_UNI_CORR_500_06",
+            "traj_UNI_CORR_500_09"
+        ],
+        "fraccion_ajuste_temporal": 0.7,
+        "semilla": 42
     },
     "validacion_por_experimento": {
         "traj_UNI_CORR_500_01": {
@@ -34,6 +65,7 @@
             "fps_utilizado": 25.0,
             "observaciones_leidas": 25536,
             "observaciones_aceptadas": 25536,
+            "frames_desordenados_en_archivo": 0,
             "detalle_descartes_observaciones": {
                 "duplicados_espaciotemporales": 0,
                 "id_o_frame_invalido": 0,
@@ -55,6 +87,7 @@
             "fps_utilizado": 25.0,
             "observaciones_leidas": 165585,
             "observaciones_aceptadas": 165585,
+            "frames_desordenados_en_archivo": 0,
             "detalle_descartes_observaciones": {
                 "duplicados_espaciotemporales": 0,
                 "id_o_frame_invalido": 0,
@@ -76,6 +109,7 @@
             "fps_utilizado": 25.0,
             "observaciones_leidas": 254009,
             "observaciones_aceptadas": 254009,
+            "frames_desordenados_en_archivo": 0,
             "detalle_descartes_observaciones": {
                 "duplicados_espaciotemporales": 0,
                 "id_o_frame_invalido": 0,
@@ -97,6 +131,7 @@
             "fps_utilizado": 25.0,
             "observaciones_leidas": 347836,
             "observaciones_aceptadas": 347836,
+            "frames_desordenados_en_archivo": 0,
             "detalle_descartes_observaciones": {
                 "duplicados_espaciotemporales": 0,
                 "id_o_frame_invalido": 0,
@@ -118,6 +153,7 @@
             "fps_utilizado": 25.0,
             "observaciones_leidas": 363065,
             "observaciones_aceptadas": 363065,
+            "frames_desordenados_en_archivo": 0,
             "detalle_descartes_observaciones": {
                 "duplicados_espaciotemporales": 0,
                 "id_o_frame_invalido": 0,
@@ -139,6 +175,7 @@
             "fps_utilizado": 25.0,
             "observaciones_leidas": 417956,
             "observaciones_aceptadas": 417956,
+            "frames_desordenados_en_archivo": 0,
             "detalle_descartes_observaciones": {
                 "duplicados_espaciotemporales": 0,
                 "id_o_frame_invalido": 0,
@@ -160,6 +197,7 @@
             "fps_utilizado": 25.0,
             "observaciones_leidas": 549608,
             "observaciones_aceptadas": 549608,
+            "frames_desordenados_en_archivo": 0,
             "detalle_descartes_observaciones": {
                 "duplicados_espaciotemporales": 0,
                 "id_o_frame_invalido": 0,
@@ -181,6 +219,7 @@
             "fps_utilizado": 25.0,
             "observaciones_leidas": 364934,
             "observaciones_aceptadas": 364934,
+            "frames_desordenados_en_archivo": 0,
             "detalle_descartes_observaciones": {
                 "duplicados_espaciotemporales": 0,
                 "id_o_frame_invalido": 0,
@@ -202,6 +241,7 @@
             "fps_utilizado": 25.0,
             "observaciones_leidas": 268678,
             "observaciones_aceptadas": 268678,
+            "frames_desordenados_en_archivo": 0,
             "detalle_descartes_observaciones": {
                 "duplicados_espaciotemporales": 0,
                 "id_o_frame_invalido": 0,

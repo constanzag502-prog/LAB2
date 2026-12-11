@@ -1,0 +1,10 @@
+experimento,fps_cabecera,fps_utilizado,observaciones_validas,peatones_validos,frames_desordenados_en_archivo,duplicados_eliminados_lab1,duplicados_restantes,dt_no_positivos,tramos_con_hueco,frames_faltantes,dt_min_s,dt_max_s,peatones_con_pocas_obs,obs_min_por_peaton,x_min,x_max,y_min,y_max,v_mediana_1frame_m_s,obs_quitadas_por_salto_lab1,trayectorias_descartadas_lab1,experimento_mas_libre,chequeo_fps_unidades
+traj_UNI_CORR_500_01,25,25,25535,148,0,0,0,0,1,1,0.04,0.08,0,100,-5.484,4.67,0.219,4.704,1.4484,1,0,True,velocidad libre plausible
+traj_UNI_CORR_500_02,25,25,165584,760,0,0,0,0,1,1,0.04,0.08,0,137,-5.548,4.658,0.173,4.92,1.1643,1,0,False,velocidad libre plausible
+traj_UNI_CORR_500_03,25,25,254009,916,0,0,0,0,0,0,0.04,0.04,0,129,-5.543,4.663,0.157,4.864,0.912,0,0,False,velocidad libre plausible
+traj_UNI_CORR_500_04,25,25,347836,909,0,0,0,0,0,0,0.04,0.04,0,164,-5.546,4.661,0.145,4.98,0.646,0,0,False,velocidad libre plausible
+traj_UNI_CORR_500_05,25,25,363065,905,0,0,0,0,0,0,0.04,0.04,0,134,-5.547,4.664,0.081,4.906,0.6093,0,0,False,velocidad libre plausible
+traj_UNI_CORR_500_06,25,25,417956,913,0,0,0,0,0,0,0.04,0.04,0,150,-5.547,4.663,0.129,4.971,0.5381,0,0,False,velocidad libre plausible
+traj_UNI_CORR_500_07,25,25,549533,913,0,0,0,0,69,74,0.04,0.12,0,161,-5.564,4.67,0.08,4.885,0.4166,74,1,False,velocidad libre plausible
+traj_UNI_CORR_500_08,25,25,363648,468,0,0,0,0,63,80,0.04,0.16,0,54,-5.481,4.703,0.089,4.95,0.3032,89,9,False,velocidad libre plausible
+traj_UNI_CORR_500_09,25,25,266046,299,0,0,0,0,36,49,0.04,0.2,0,88,-5.492,4.648,0.123,4.903,0.2316,49,11,False,velocidad libre plausible

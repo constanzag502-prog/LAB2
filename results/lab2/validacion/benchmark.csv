@@ -1,0 +1,4 @@
+experimento,n_observaciones,n_tramos,repeticiones,t_lab1_mediana_s,t_lab1_min_s,t_lab1_std_s,t_numpy_mediana_s,t_numpy_min_s,t_numpy_std_s,aceleracion_x,mismo_numero_de_tramos,diferencia_max_m_s,resultados_consistentes
+traj_UNI_CORR_500_01,25535,25387,7,0.0200553,0.0193478,0.00288382,0.0003704,0.0003686,3.96337e-05,54.145,True,8.88178e-16,True
+traj_UNI_CORR_500_04,347836,346927,7,0.309319,0.296116,0.0252351,0.0132183,0.012837,0.000335291,23.4008,True,4.44089e-16,True
+traj_UNI_CORR_500_07,549533,548620,7,0.512679,0.443629,0.0298612,0.016771,0.0158014,0.0010511,30.5694,True,8.88178e-16,True

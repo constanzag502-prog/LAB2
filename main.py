@@ -16,6 +16,14 @@ from stages import (
     AnalisisEspacial,
     ComparacionExperimentos,
     ExportacionResultados,
+    OrganizacionDatos,
+    ProcesamientoNumerico,
+    AnalisisEstadistico,
+    AnalisisEspacialCientifico,
+    ModeladoMatematico,
+    FlujoDensidad,
+    VisualizacionCientifica,
+    ExportacionLab2,
 )
 
 # ===== Lectura de argumentos de terminal (--input, --output, --fps, umbrales) =====
@@ -53,11 +61,44 @@ def crear_parser() -> argparse.ArgumentParser:
         help="Largo [m] en x del área de medición de densidad, centrada en x=0 (por defecto: 2.0). "
              "'--ancho-zona' se mantiene como alias.",
     )
+    # ----- Laboratorio 2 -----
+    parser.add_argument(
+        "--k-vecinos", type=int, default=10,
+        help="Vecinos más cercanos para el espaciamiento medio s̄ (por defecto: 10).",
+    )
+    parser.add_argument(
+        "--ventana-suavizado", type=int, default=25,
+        help="Tamaño k [frames] de la media móvil (por defecto: 25 = 1 s a 25 fps).",
+    )
+    parser.add_argument(
+        "--celda-mapa", type=float, default=0.25,
+        help="Tamaño [m] de las celdas del mapa de calor (por defecto: 0.25).",
+    )
+    parser.add_argument(
+        "--validacion", type=str, default="03,06,09",
+        help="Experimentos reservados para validar los modelos, separados por coma (por defecto: 03,06,09).",
+    )
+    parser.add_argument(
+        "--repeticiones", type=int, default=7,
+        help="Repeticiones de cada medición de tiempo en la comparación Lab 1 vs NumPy (por defecto: 7).",
+    )
+    parser.add_argument(
+        "--sin-benchmark", action="store_true",
+        help="Omite la comparación de rendimiento (ejecución más rápida).",
+    )
+    parser.add_argument(
+        "--sin-detalle", action="store_true",
+        help="No exporta los datos procesados por observación (archivos más pesados).",
+    )
+    parser.add_argument(
+        "--solo-lab1", action="store_true",
+        help="Ejecuta solo las 6 etapas del Laboratorio 1.",
+    )
     return parser
 
-# ===== Función principal: arma la configuración, define las 6 etapas y ejecuta el pipeline =====
+# ===== Función principal: arma la configuración, define las etapas y ejecuta el pipeline =====
 def main(argumentos: Sequence[str] | None = None) -> int:
-    """Configura y ejecuta las 6 etapas del pipeline."""
+    """Configura y ejecuta las 6 etapas del Lab 1 y las 8 etapas del Lab 2."""
     configuracion = crear_parser().parse_args(argumentos)
     configuracion.output.mkdir(parents=True, exist_ok=True)
 
@@ -69,6 +110,14 @@ def main(argumentos: Sequence[str] | None = None) -> int:
         duracion_min_detencion=configuracion.duracion_detencion,
         v_max_salto=configuracion.v_max_salto,
         largo_area=configuracion.largo_area,
+        k_vecinos=configuracion.k_vecinos,
+        ventana_suavizado=configuracion.ventana_suavizado,
+        tamano_celda_m=configuracion.celda_mapa,
+        experimentos_validacion=tuple(
+            f"traj_UNI_CORR_500_{e.strip().zfill(2)}" if len(e.strip()) <= 2 else e.strip()
+            for e in configuracion.validacion.split(",") if e.strip()
+        ),
+        repeticiones_benchmark=configuracion.repeticiones,
     )
 
     etapas = [
@@ -79,6 +128,17 @@ def main(argumentos: Sequence[str] | None = None) -> int:
         ComparacionExperimentos(),
         ExportacionResultados(),
     ]
+    if not configuracion.solo_lab1:
+        etapas += [
+            OrganizacionDatos(),
+            ProcesamientoNumerico(ejecutar_benchmark=not configuracion.sin_benchmark),
+            AnalisisEstadistico(),
+            AnalisisEspacialCientifico(),
+            ModeladoMatematico(),
+            FlujoDensidad(),
+            VisualizacionCientifica(),
+            ExportacionLab2(exportar_detalle=not configuracion.sin_detalle),
+        ]
     pipeline = Pipeline(etapas)
 
     print("Configuración seleccionada:")
@@ -89,6 +149,10 @@ def main(argumentos: Sequence[str] | None = None) -> int:
     print(f"  Detención: v < {contexto.umbral_detencion} m/s durante >= {contexto.duracion_min_detencion} s")
     print(f"  Salto imposible: v > {contexto.v_max_salto} m/s")
     print(f"  Largo del área de medición: {contexto.largo_area} m")
+    if not configuracion.solo_lab1:
+        print(f"  [Lab 2] K vecinos: {contexto.k_vecinos} | media móvil: {contexto.ventana_suavizado} frames | "
+              f"celda mapa: {contexto.tamano_celda_m} m")
+        print(f"  [Lab 2] Experimentos reservados para validar: {', '.join(contexto.experimentos_validacion)}")
 
     return 0 if pipeline.ejecutar(contexto) else 1
 

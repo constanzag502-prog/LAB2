@@ -1,0 +1,4 @@
+ventana_frames,ventana_s,retraso_s,pct_tramos_sin_valor,desv_original_m_s,desv_suavizada_m_s,ruido_eliminado_m_s,rugosidad_relativa
+5,0.2,0.08,0.907323,0.345868,0.32672,0.117394,0.220336
+25,1,0.48,5.44394,0.337681,0.310384,0.145808,0.0470497
+50,2,0.98,11.1147,0.328387,0.299773,0.152179,0.0245084
